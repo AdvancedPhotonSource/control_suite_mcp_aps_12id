@@ -1,0 +1,24 @@
+[project]
+name = "control-suite-mcp-aps-12id"
+version = "0.1.0"
+description = "MCP server package for APS 12-ID beamline controls."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp>=1.9.0",
+    "numpy>=2.0.0",
+    "pyyaml>=6.0.0",
+    "pyzmq>=26.0.0",
+]
+
+[project.scripts]
+aps-12id = "control_suite_mcp_aps_12id.launcher:main"
+aps-12id-worker = "control_suite_mcp_aps_12id.worker:main"
+aps-12id-mcp = "control_suite_mcp_aps_12id.mcp_server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+package = true

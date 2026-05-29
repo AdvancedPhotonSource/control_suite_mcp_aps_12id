@@ -1,0 +1,28 @@
+launcher:
+  worker_startup_timeout_s: 10
+  shutdown_timeout_s: 5
+
+worker:
+  endpoint: "tcp://127.0.0.1:5555"
+  request_timeout_ms: 30000
+
+mcp:
+  host: "0.0.0.0"
+  port: 8050
+  path: "/mcp"
+
+artifacts:
+  output_dir: "./artifacts"
+
+safety:
+  simulation_mode: true
+  allow_hardware_moves: false
+
+tools:
+  acquire_image_defaults:
+    x_center: 0.0
+    y_center: 0.0
+    size_x: 10.0
+    size_y: 10.0
+    scan_step: 0.1
+    exposure_time_s: 1.0
